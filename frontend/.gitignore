@@ -1,0 +1,102 @@
+# ============================
+# QueryMind - .gitignore
+# ============================
+
+# ----------------------------
+# Secrets / Environment
+# ----------------------------
+.env
+.env.*
+!.env.example
+
+# ----------------------------
+# Python (Backend)
+# ----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+backend/.venv/
+backend/venv/
+backend/env/
+
+# Python packaging / tooling
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+coverage/
+htmlcov/
+.pycoverage
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# SQLite / database artifacts
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+backend/database/querymind.db
+
+# ----------------------------
+# Node / Frontend (Vite/React)
+# ----------------------------
+node_modules/
+frontend/node_modules/
+
+# Vite build output
+dist/
+frontend/dist/
+dist-ssr/
+frontend/dist-ssr/
+
+# Vite / bundler cache
+*.local
+.vite/
+frontend/.vite/
+
+# Package managers
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ----------------------------
+# Logs
+# ----------------------------
+logs/
+*.log
+
+# ----------------------------
+# OS / Editor
+# ----------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ----------------------------
+# Misc
+# ----------------------------
+*.tmp
+*.temp

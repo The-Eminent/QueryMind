@@ -1,0 +1,1 @@
+# QueryMind SQL agent package.

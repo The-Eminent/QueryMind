@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+langchain-openai
+sqlalchemy
+python-dotenv
+faker
+rapidfuzz
